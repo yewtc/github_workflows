@@ -16,10 +16,9 @@ jobs:
       - name: Install Perl::Metrics::Simple
         run: sudo cpanm Perl::Metrics::Simple
       - name: Check out code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Perl version
         run: perl -V
       - name: Run countperl
         run: |
           countperl lib
-

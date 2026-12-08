@@ -14,7 +14,7 @@ jobs:
           - 'latest'
     name: Build and release
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Perl version
         run: perl -V
       - name: Install cpanm and jq
@@ -38,4 +38,3 @@ jobs:
           jq -r .name META.json
           jq -r .version META.json
           ls -l *.tar.gz
-

@@ -12,11 +12,10 @@ jobs:
     runs-on: ubuntu-latest
     container: davorg/perl-perlcritic
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Perl version
         run: perl -V
       - name: Run perlcritic
         run: |
           perlcritic -${{ inputs.level }} .
         continue-on-error: true
-
